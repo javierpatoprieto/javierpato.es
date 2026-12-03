@@ -48,7 +48,7 @@ const jsonld = [
   },
 ];
 ---
-<Layout title={`${d.title} | Javier Pato`} description={d.description} ogImage={d.cover} jsonld={jsonld}>
+<Layout title={`${d.seoTitle ?? d.title} | Javier Pato`} description={d.description} ogImage={d.cover} jsonld={jsonld}>
   <article class="section post">
     <div class="wrap post__wrap">
       <nav class="post__bc" aria-label="Migas"><a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <span>{d.tags[0] ?? 'Artículo'}</span></nav>
