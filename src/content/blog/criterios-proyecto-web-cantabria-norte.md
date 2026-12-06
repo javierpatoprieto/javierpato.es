@@ -40,7 +40,7 @@ Lo que miro:
 - **Material a tiempo** — textos, fotos, logos, accesos. Sin eso, el plazo se alarga aunque yo esté listo.
 - **Una ronda de cambios seria** — no «infinitas vueltas». El criterio se aprueba pronto; el detalle se afina después.
 
-Si tu presupuesto está por debajo del plan que necesitas, te digo el tamaño correcto —o te recomiendo no empezar todavía.
+Si tu presupuesto está por debajo del plan que necesitas, te digo el tamaño correcto —o te recomiendo no empezar todavía. Y si comparas varias ofertas, aquí cuento [qué preguntar antes de firmar un presupuesto](/blog/presupuesto-pagina-web/).
 
 ## 3) Cuándo recomiendo no empezar (y por qué eso genera confianza)
 

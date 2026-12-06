@@ -21,7 +21,7 @@ En la práctica, para un negocio local en Cantabria te vas a mover en estos rang
 - **Web de 6 páginas: alrededor de 699€.** Para contarlo todo bien, con espacio para blog o casos.
 - **Tienda online: desde 999€.** Catálogo, pagos y la base para [vender por internet](/tienda-online-cantabria/).
 
-Puedes ver el desglose completo y configurar tu presupuesto en la [página de precios](/precios/), y qué entra exactamente en cada plan lo detallo en [diseño web en Cantabria](/diseno-web-cantabria/).
+Puedes ver el desglose completo y configurar tu presupuesto en la [página de precios](/precios/), y qué entra exactamente en cada plan lo detallo en [diseño web en Cantabria](/diseno-web-cantabria/). Si ya tienes un presupuesto en la mano, en [qué debe incluir un presupuesto de página web](/blog/presupuesto-pagina-web/) explico cómo leerlo línea a línea.
 
 ## ¿Por qué hay tanta diferencia con una agencia?
 
