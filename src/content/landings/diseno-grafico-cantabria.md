@@ -69,6 +69,20 @@ Hay una decisión técnica que casi nadie toma y cambia el resultado: **un dossi
 
 Los encargos que más se repiten aquí son concretos: la empresa industrial o de servicios que presenta una oferta a un cliente grande o a una licitación; el alojamiento rural o la empresa de turismo activo que manda su propuesta a agencias y a grupos; el restaurante o la finca que envía su dossier de eventos y bodas; y la marca de producto local que va a una feria o quiere entrar en tiendas gourmet de fuera de Cantabria. Cada uno se ordena distinto, porque quien lo lee decide cosas distintas.
 
+<h2 id="catalogo">Diseño de catálogos en Cantabria: que se encuentre el producto</h2>
+
+Un catálogo no se lee como un dossier. El dossier se lee de principio a fin una vez, antes de decidir; el catálogo se consulta muchas veces, saltando, buscando una referencia o un precio. Por eso lo que decide si funciona no es la portada, sino **lo fácil que es encontrar algo dentro**: familias de producto bien separadas, un índice que sirva de verdad y fichas que siempre ponen lo mismo en el mismo sitio.
+
+Cada ficha lleva una estructura fija: foto, nombre, referencia, medidas o formatos y lo que haga falta para pedirlo. Si una ficha pone el precio arriba y la siguiente abajo, el que compara se pierde. Y la fotografía tiene que ser coherente en todo el catálogo —mismo fondo, misma luz, mismo encuadre—; si no tienes fotos o cada una es de su padre, las produzco.
+
+### Papel, PDF o las dos cosas
+
+- **Catálogo impreso** para feria, tienda o visita comercial, con artes finales listos para imprenta.
+- **PDF interactivo** para mandar por email: índice con enlaces a cada familia y botones para pedir o escribir.
+- **Las dos salidas desde el mismo original**, y una plantilla para actualizar precios o referencias sin rehacerlo cada temporada.
+
+Si además vendes online, las fotos y las fichas del catálogo se preparan una sola vez y sirven también para la [tienda online](/tienda-online-cantabria/).
+
 ## Flyers y cartelería: se diseña para una distancia
 
 Un flyer y un cartel no son la misma pieza pequeña y grande. Un cartel de escaparate se lee desde la acera, de refilón y en dos segundos: soporta una idea y un dato, y si le metes tres párrafos no lo lee nadie. Un flyer que se da en mano se lee a un palmo, con la persona todavía delante, y ahí sí caben una oferta, unas condiciones y un código. Un buzoneo se lee en el rellano, camino de la papelera, y tiene que ganarse los cinco segundos que tarda alguien en subir la escalera.
