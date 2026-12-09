@@ -42,7 +42,7 @@ Escribir guías que respondan a lo que busca tu cliente —como esta— te posic
 
 - Llenar la web de "Cantabria, Cantabria, Cantabria" a lo bestia. Google lo penaliza.
 - Comprar enlaces de tres al cuarto. Riesgo alto, beneficio nulo.
-- Esperar resultados en una semana. El SEO local es de **meses**, pero compone como el interés.
+- Esperar resultados en una semana. El SEO local es de **meses**, pero compone como el interés. Si tu web es nueva, aquí explico [cuánto tarda una web nueva en salir en Google](/blog/cuanto-tarda-web-nueva-google/).
 
 ## Un plan realista para empezar
 
