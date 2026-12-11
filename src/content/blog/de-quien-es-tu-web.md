@@ -58,7 +58,7 @@ El alojamiento (hosting) se alquila, no se compra. Aquí la pregunta no es tanto
 
 - **¿A nombre de quién está la cuenta y la factura?** Si está a nombre del estudio, depende de él que la web siga en marcha.
 - **¿Puedes pedir una copia completa de la web?** Archivos y, si la hay, base de datos. Con esa copia, la web se puede montar en otro alojamiento.
-- **¿Tu correo depende del mismo sitio?** Si tus cuentas `@tunegocio.es` viven en el mismo alojamiento, cambiar de proveedor también afecta a tu email. Conviene saberlo antes de mover nada.
+- **¿Tu correo depende del mismo sitio?** Si tus cuentas `@tunegocio.es` viven en el mismo alojamiento, cambiar de proveedor también afecta a tu email ([cómo funciona el correo con dominio propio](/blog/correo-profesional-dominio/)). Conviene saberlo antes de mover nada.
 
 Lo razonable es que, si dejas de trabajar con el estudio, puedas llevarte la web a otro sitio sin depender de su buena voluntad.
 

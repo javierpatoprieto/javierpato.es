@@ -36,7 +36,7 @@ Si ya tienes dominio (tunegocio.es), necesito saber dónde está registrado y po
 
 ### 6. Datos básicos
 
-Dirección, horario, teléfono, email, redes y tu ficha de Google si la tienes ([aquí cómo montarla](/blog/google-business-profile-cantabria/)). Parece obvio, pero es lo que más se olvida y lo que Google más mira para el [SEO local](/blog/seo-local-cantabria/).
+Dirección, horario, teléfono, email (mejor [con tu propio dominio](/blog/correo-profesional-dominio/) que un Gmail), redes y tu ficha de Google si la tienes ([aquí cómo montarla](/blog/google-business-profile-cantabria/)). Parece obvio, pero es lo que más se olvida y lo que Google más mira para el [SEO local](/blog/seo-local-cantabria/).
 
 ## Lo que NO necesitas
 
