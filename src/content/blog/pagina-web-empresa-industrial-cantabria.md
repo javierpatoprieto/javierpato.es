@@ -43,6 +43,8 @@ La portada tiene que responder en una frase a «¿esta empresa hace lo que yo bu
 - **Una página por cada línea de servicio.** Si haces mecanizado y también calderería, son dos páginas, cada una con su título y su explicación. Así apareces por cada búsqueda y el comprador va directo a lo suyo.
 - **Decir para qué sectores trabajas**, si es un dato que te diferencia: alimentación, naval, automoción, energía, construcción.
 
+Si vendes algo técnico, el mensaje manda tanto como el diseño. Lo trabajé, por ejemplo, en la web de [Click & Cargo](/proyectos/click-and-cargo/), un software para transitarios: que un producto técnico se entienda en un vistazo.
+
 ## Capacidades: los datos que nadie pone y todos buscan
 
 Es la parte que más falta en las webs industriales y la que más pesa en la decisión. Un comprador técnico quiere comprobar, antes de llamar, que tu taller puede con su trabajo:
