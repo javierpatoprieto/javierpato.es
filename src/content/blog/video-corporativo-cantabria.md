@@ -1,5 +1,6 @@
 ---
 title: "Vídeo corporativo para empresas en Cantabria"
+seoTitle: "Vídeo corporativo en Cantabria: guía para pymes"
 description: "Un buen vídeo cuenta en 30 segundos lo que tu web tarda tres párrafos en explicar. Cómo uso vídeo (y IA) para presentar tu negocio en Cantabria."
 pubDate: 2026-07-16
 updatedDate: 2026-10-23
