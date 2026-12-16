@@ -1,5 +1,6 @@
 ---
 title: "Ley de accesibilidad web: a qué negocios afecta y qué revisar"
+seoTitle: "Ley de accesibilidad web: a quién afecta"
 description: "Qué dice la Ley 11/2023 sobre accesibilidad web, desde cuándo se aplica, qué negocios están obligados, la exención de microempresas y qué revisar en tu web o tienda online."
 pubDate: 2026-11-19
 keyword: "ley accesibilidad web empresas"

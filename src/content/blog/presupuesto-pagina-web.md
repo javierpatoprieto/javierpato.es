@@ -1,5 +1,6 @@
 ---
 title: "Presupuesto de página web: qué debe incluir y qué preguntar antes de firmar"
+seoTitle: "Presupuesto de página web: qué debe incluir"
 description: "Cómo leer un presupuesto de página web línea a línea: dominio, alojamiento, mantenimiento, rondas de cambios, plazos y propiedad. Y las preguntas que conviene hacer antes de firmar."
 pubDate: 2026-11-12
 keyword: "presupuesto página web"
