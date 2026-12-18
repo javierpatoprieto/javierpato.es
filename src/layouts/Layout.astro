@@ -31,12 +31,16 @@ const {
 } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site ?? 'https://javierpato.es').toString();
 
+// Descripción FIJA del estudio (entidad ProfessionalService): no depende de la página.
+const studioDescription =
+  'Estudio de diseño web y marca de Javier Pato en Santander (Cantabria): webs a medida, tiendas online, branding y diseño gráfico para negocios de Cantabria, con trato directo y precios publicados.';
+
 const baseLd = {
   '@context': 'https://schema.org',
   '@type': 'ProfessionalService',
   '@id': 'https://javierpato.es/#estudio',
   name: 'Javier Pato — Diseño web y marca',
-  description,
+  description: studioDescription,
   url: 'https://javierpato.es',
   image: 'https://javierpato.es/og.jpg',
   telephone: '+34669385624',
@@ -146,7 +150,6 @@ const baseLd = {
   founder: { '@id': 'https://javierpato.es/#javier' },
   sameAs: [
     'https://instagram.com/javierpato',
-    'https://x.com/ArtiMindArt',
     'https://www.domestika.org/es/javierrrr',
     'https://www.linkedin.com/in/javierpato',
   ],
@@ -192,7 +195,6 @@ const personLd = {
   knowsLanguage: ['es', 'en'],
   sameAs: [
     'https://instagram.com/javierpato',
-    'https://x.com/ArtiMindArt',
     'https://www.domestika.org/es/javierrrr',
     'https://www.linkedin.com/in/javierpato',
   ],
