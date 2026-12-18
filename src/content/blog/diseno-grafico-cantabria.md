@@ -1,5 +1,6 @@
 ---
 title: "Qué piezas de diseño gráfico encargar y en qué orden"
+seoTitle: "Qué piezas de diseño gráfico encargar"
 description: "Logo, carta, dossier, redes o packaging: qué diseño gráfico necesita un negocio, cómo priorizarlo y cómo elegir por dónde empezar."
 pubDate: 2026-06-16
 updatedDate: 2026-10-02

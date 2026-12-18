@@ -1,5 +1,6 @@
 ---
 title: "Qué es el branding de un negocio y cuándo renovarlo"
+seoTitle: "Qué es el branding y cuándo renovarlo"
 description: "Qué es el branding más allá del logo, cómo notar si tu marca frena las ventas y por dónde empezar sin encargar un manual de ochenta páginas."
 pubDate: 2026-06-10
 keyword: "qué es el branding de un negocio"

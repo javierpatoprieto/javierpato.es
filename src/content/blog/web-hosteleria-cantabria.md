@@ -1,5 +1,6 @@
 ---
 title: "Qué debe tener la web de un restaurante y cuánto cuesta"
+seoTitle: "Qué debe tener la web de un restaurante"
 description: "Carta, fotos, reserva y ficha de Google: qué revisar en la web de un bar o restaurante, cómo elegirla y qué presupuesto tiene sentido."
 pubDate: 2026-06-08
 keyword: "qué debe tener la web de un restaurante"

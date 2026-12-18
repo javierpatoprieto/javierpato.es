@@ -1,5 +1,6 @@
 ---
 title: "Cuánto cuesta la web de un autónomo y cómo elegirla"
+seoTitle: "Cuánto cuesta la web de un autónomo"
 description: "Qué necesita la página de un autónomo o un negocio pequeño, qué presupuesto tiene sentido y cómo distinguir una web que trae clientes de una plantilla."
 pubDate: 2026-05-30
 keyword: "cuánto cuesta la web de un autónomo"

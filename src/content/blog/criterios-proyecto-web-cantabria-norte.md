@@ -1,6 +1,7 @@
 ---
 title: "Cómo elijo un proyecto web en Cantabria | Criterios"
-description: "Criterios claros antes de aceptar un cliente en Cantabria y el norte: primera llamada, presupuesto, plazos y cuándo recomiendo no empezar. Para quien quiere contratar con criterio."
+seoTitle: "Cómo elijo un proyecto web en Cantabria"
+description: "Criterios claros antes de aceptar un proyecto web en Cantabria: primera llamada, presupuesto, plazos y cuándo recomiendo no empezar."
 pubDate: 2026-09-27
 keyword: "contratar diseñador web Cantabria"
 tags: ["Diseño web", "Proceso"]

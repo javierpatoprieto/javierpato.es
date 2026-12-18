@@ -1,5 +1,6 @@
 ---
 title: "Cómo montar una tienda online: costes y decisiones"
+seoTitle: "Cómo montar una tienda online: guía y costes"
 description: "Qué decidir antes de vender por internet: plataforma, pagos, envíos y fotos, cuánto suele costar una tienda y los errores que dejan el carrito a medias."
 pubDate: 2026-06-12
 updatedDate: 2026-10-21

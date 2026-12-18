@@ -1,5 +1,6 @@
 ---
 title: "Cómo elegir quién te hace la web y qué preguntarle"
+seoTitle: "Cómo elegir diseñador web y qué preguntar"
 description: "Qué mirar en un presupuesto de página web, qué preguntar antes de firmar y las señales de alarma para no pagar dos veces el mismo trabajo."
 pubDate: 2026-06-18
 keyword: "cómo elegir un diseñador web"
