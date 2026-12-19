@@ -1,7 +1,7 @@
 ---
 title: "De quién es tu web cuando la pagas: dominio, hosting, código y textos"
 seoTitle: "De quién es tu web cuando la pagas"
-description: "Pagaste tu página web, pero ¿es tuya? Qué pasa con el dominio, el alojamiento, el código, los textos y las fotos, qué dice la ley y qué conviene dejar por escrito."
+description: "Pagaste tu web, pero ¿es tuya? Qué pasa con el dominio, alojamiento, código, textos y fotos, qué dice la ley y qué conviene dejar por escrito."
 pubDate: 2026-11-26
 keyword: "de quién es mi página web"
 tags: ["Diseño web", "Guía", "Propiedad"]

@@ -53,7 +53,7 @@ Lo que sí decide la elección es tu catálogo:
 
 ## Pagos: que comprar dé confianza
 
-Pagar es el momento de más duda. Que se vean tus datos de empresa, un contacto real y unas condiciones de venta claras. Ayuda mucho ofrecer los métodos que ya usa: **tarjeta** siempre, y según tu público, **Bizum** o alguna pasarela conocida. Cada método cobra su comisión: métela en el precio desde el principio.
+Pagar es el momento de más duda. Que se vean tus datos de empresa, un contacto real y unas condiciones de venta claras (y revisa si te afecta la [ley de accesibilidad web](/blog/ley-accesibilidad-web/)). Ayuda mucho ofrecer los métodos que ya usa: **tarjeta** siempre, y según tu público, **Bizum** o alguna pasarela conocida. Cada método cobra su comisión: métela en el precio desde el principio.
 
 ## Envíos: el punto donde más carritos se pierden
 

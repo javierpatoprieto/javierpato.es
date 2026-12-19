@@ -70,7 +70,7 @@ Conviene resolver las fotos **antes** de maquetar la tienda, no después. Una we
 
 ## Fotos que también ayudan en Google
 
-Una buena foto no solo convence a quien llega: también ayuda a que lleguen. Las imágenes ligeras hacen que la página cargue rápido, algo que Google tiene en cuenta. Un nombre de archivo descriptivo y un texto alternativo que diga qué se ve —"tarro de miel de brezo de 500 g", no "IMG_4032"— le explican a Google qué vendes y hacen la web más accesible. Y las fotos propias pueden aparecer en Google Imágenes, algo que no pasa con las del fabricante que ya tienen otras cien tiendas. Si quieres ir más allá, en la guía de [SEO local en Cantabria](/blog/seo-local-cantabria/) cuento el resto.
+Una buena foto no solo convence a quien llega: también ayuda a que lleguen. Las imágenes ligeras hacen que la página cargue rápido, algo que Google tiene en cuenta. Un nombre de archivo descriptivo y un texto alternativo que diga qué se ve —"tarro de miel de brezo de 500 g", no "IMG_4032"— le explican a Google qué vendes y hacen la web más [accesible](/blog/ley-accesibilidad-web/). Y las fotos propias pueden aparecer en Google Imágenes, algo que no pasa con las del fabricante que ya tienen otras cien tiendas. Si quieres ir más allá, en la guía de [SEO local en Cantabria](/blog/seo-local-cantabria/) cuento el resto.
 
 ## No solo producto
 

@@ -21,7 +21,7 @@ Antes de leer nada, el color ya te ha dicho algo: si eres cercano o serio, barat
 - **Elegir por gusto propio,** no por lo que conecta con tu cliente.
 - **Copiar a la competencia** y acabar siendo indistinguibles.
 - **Usar demasiados colores:** una marca reconocible tiene una paleta corta y disciplinada.
-- **No pensar en el contraste:** si el texto no se lee, no hay diseño que valga (y encima es un problema de accesibilidad).
+- **No pensar en el contraste:** si el texto no se lee, no hay diseño que valga (y encima es un problema de [accesibilidad web](/blog/ley-accesibilidad-web/)).
 
 ## Una paleta es un sistema, no un color
 
