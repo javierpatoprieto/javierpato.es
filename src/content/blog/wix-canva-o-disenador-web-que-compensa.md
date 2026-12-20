@@ -37,7 +37,7 @@ No "ponerlo bonito". Es decidir qué se dice primero, qué se quita, cómo se en
 
 ## El punto medio que suelo proponer
 
-Una [web one page](/precios/) hecha por mí en tres días, con tu dominio y sin cuota mensual de plataforma. Cuesta lo que te costaría Wix en un año y medio, y es tuya. Si más adelante creces, se amplía. Y si en algún momento quieres tocar los textos tú, te lo dejo preparado.
+Una [web one page](/precios/) hecha por mí en tres días, con tu dominio y sin cuota mensual de plataforma. Cuesta lo que te costaría Wix en un año y medio, y [es tuya de verdad](/blog/de-quien-es-tu-web/). Si más adelante creces, se amplía. Y si en algún momento quieres tocar los textos tú, te lo dejo preparado.
 
 ## La pregunta que resuelve la duda
 

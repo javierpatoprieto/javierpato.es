@@ -1,6 +1,6 @@
 ---
 title: "Web para nutricionistas en Cantabria"
-description: "Web para nutricionistas en Cantabria: cómo demostrar resultados, vender consultas online y presenciales, y construir una marca de salud que genere confianza."
+description: "Web para nutricionistas en Cantabria: muestra resultados, vende consultas online y presenciales y construye una marca de salud que genere confianza."
 pubDate: 2026-06-19
 updatedDate: 2026-10-18
 keyword: "página web nutricionista Cantabria"

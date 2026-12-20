@@ -1,7 +1,7 @@
 ---
 title: "Página web para empresas industriales en Cantabria: lo que mira un comprador B2B"
 seoTitle: "Web para empresas industriales en Cantabria"
-description: "Qué busca un comprador profesional cuando entra en la web de un taller, una empresa de mecanizado o un suministrador industrial en Cantabria, y cómo dárselo."
+description: "Qué busca un comprador profesional en la web de un taller, una empresa de mecanizado o un suministrador industrial en Cantabria, y cómo dárselo."
 pubDate: 2026-11-03
 keyword: "página web empresa industrial Cantabria"
 tags: ["Diseño web", "B2B", "Industria"]

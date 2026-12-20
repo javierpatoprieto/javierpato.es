@@ -32,7 +32,7 @@ Si tienes logo, mándamelo en la mejor calidad que tengas: ideal un archivo vect
 
 ### 5. Acceso al dominio
 
-Si ya tienes dominio (tunegocio.es), necesito saber dónde está registrado y poder entrar. Si no lo tienes, lo registramos juntos en diez minutos. Y es tuyo, no mío: lo explico en [mantenimiento web](/blog/mantenimiento-web-cantabria/).
+Si ya tienes dominio (tunegocio.es), necesito saber dónde está registrado y poder entrar. Si no lo tienes, lo registramos juntos en diez minutos. Y es tuyo, no mío: lo explico en [de quién es tu web cuando la pagas](/blog/de-quien-es-tu-web/) y en [mantenimiento web](/blog/mantenimiento-web-cantabria/).
 
 ### 6. Datos básicos
 

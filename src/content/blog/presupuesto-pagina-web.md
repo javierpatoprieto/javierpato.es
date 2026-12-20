@@ -96,7 +96,7 @@ Es la pregunta que menos se hace y la que más problemas da después. Antes de f
 - **Si hay cuotas mensuales** ligadas a la web y qué pasa si las dejas.
 - **Si te dan los accesos** (panel, alojamiento, dominio) al terminar.
 
-Si cambias de proveedor algún día, todo esto marca la diferencia entre una mudanza tranquila y empezar de cero. Lo cuento con más detalle en [cambiar de web sin perder Google](/blog/cambiar-de-web-sin-perder-google/). En mi caso, pagas la web una vez y es tuya.
+Si cambias de proveedor algún día, todo esto marca la diferencia entre una mudanza tranquila y empezar de cero. Lo cuento con más detalle en [cambiar de web sin perder Google](/blog/cambiar-de-web-sin-perder-google/). En mi caso, pagas la web una vez y es tuya — aquí detallo [de quién es tu web cuando la pagas](/blog/de-quien-es-tu-web/) (dominio, alojamiento, código y contenidos).
 
 ## Las preguntas que haría antes de firmar
 

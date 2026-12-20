@@ -1,6 +1,6 @@
 ---
 title: "Web para reformas y gremios en Cantabria"
-description: "Fontaneros, electricistas, reformas, pintores: cómo tiene que ser tu web para que te encuentren en Google, vean tu trabajo y te pidan presupuesto. Desde 299€."
+description: "Fontaneros, electricistas, reformas y pintores: cómo debe ser tu web para aparecer en Google, mostrar tu trabajo y recibir presupuestos. Desde 299€."
 pubDate: 2026-08-24
 keyword: "diseño web reformas Cantabria"
 tags: ["Sectores", "Diseño web"]
