@@ -52,9 +52,10 @@ const jsonld = [
   <article class="section post">
     <div class="wrap post__wrap">
       <nav class="post__bc" aria-label="Migas"><a href="/blog/">Blog</a> <span aria-hidden="true">/</span> <span>{d.tags[0] ?? 'Artículo'}</span></nav>
-      <span class="post__meta">{d.read} de lectura · {fmt(d.pubDate)}{d.updatedDate && <> · Actualizado el {fmt(d.updatedDate)}</>}</span>
+      <span class="post__meta">{d.read} de lectura</span>
       <h1 class="post__h1">{d.title}</h1>
       <p class="post__intro">{d.description}</p>
+      <p class="post__byline">Por <a href="/estudio/" rel="author">Javier Pato</a> · <time datetime={d.pubDate.toISOString()}>{fmt(d.pubDate)}</time>{d.updatedDate && <> · Actualizado el <time datetime={d.updatedDate.toISOString()}>{fmt(d.updatedDate)}</time></>}</p>
       {/* LCP del artículo: nunca lazy. width/height = la caja renderizada (16/9,
           la portada se recorta con object-fit: cover), así no hay salto de layout.
           alt vacío a propósito: la portada es decorativa y el h1 de justo encima
@@ -90,6 +91,8 @@ const jsonld = [
     .post__bc a { color: var(--accent-ink); }
     .post__meta { font-family: var(--font-mono); font-size: 0.78rem; color: var(--accent-ink); text-transform: uppercase; letter-spacing: 0.06em; }
     .post__h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); font-weight: 700; line-height: 1.0; margin: var(--s-3) 0 var(--s-4); }
+    .post__byline { font-size: 0.9rem; color: var(--ink-mute); margin: calc(var(--s-3) * -1) 0 var(--s-5); }
+    .post__byline a { color: var(--accent-ink); font-weight: 600; border-bottom: 1px solid currentColor; }
     .post__intro { font-size: var(--fs-lead); color: var(--ink-soft); line-height: 1.4; margin-bottom: var(--s-5); }
     .post__cover { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 16/9; margin-bottom: var(--s-6); }
     .post__cover img { width: 100%; height: 100%; object-fit: cover; }

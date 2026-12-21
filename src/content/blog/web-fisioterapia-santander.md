@@ -62,6 +62,8 @@ En fisioterapia, el paciente pone el cuerpo en tus manos. Antes de reservar quie
 - **Fotos reales** de la clínica, las cabinas y el equipo. Las fotos de banco de imágenes con modelos sonrientes restan más de lo que suman.
 - **Diseño sobrio**: una web limpia y tranquila transmite lo mismo que quieres transmitir en consulta.
 
+Un ejemplo real de este enfoque es la web de [Fisio Mamá](/proyectos/fisio-mama/), clínica de fisioterapia de embarazo y posparto en Santander, donde la prioridad fue transmitir calma desde el primer vistazo.
+
 ## La ficha de Google y las reseñas
 
 Para búsquedas como *fisioterapeuta en Santander*, buena parte de los clics se los lleva el mapa. Por eso la web y tu ficha de Google van juntas:
