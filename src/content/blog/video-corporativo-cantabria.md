@@ -37,7 +37,7 @@ Lo importante es decidir el objetivo antes de grabar nada. Un vídeo que intenta
 No todos los vídeos sirven para lo mismo. Estos son los formatos que más suelo recomendar a negocios pequeños y medianos:
 
 - **Vídeo de presentación:** quién eres, qué haces y para quién. Es el que va en la portada de la web o en la página del estudio, y el que más confianza genera.
-- **Vídeo de proceso:** cómo trabajas por dentro. En un taller, una cocina, una clínica o una obra, enseñar el proceso explica tu valor mejor que cualquier lista de ventajas.
+- **Vídeo de proceso:** cómo trabajas por dentro. En un taller, una cocina, una clínica o una obra, enseñar el proceso explica tu valor mejor que cualquier lista de ventajas (en una [web para empresas industriales en Cantabria](/blog/pagina-web-empresa-industrial-cantabria/) suele ser lo que más convence a un comprador B2B).
 - **Vídeo de producto:** cómo es, cómo se usa y cómo queda. Muy útil en tiendas online y en negocios que venden algo que hay que ver para entender.
 - **Piezas cortas para redes:** cortes verticales de pocos segundos pensados para Instagram, TikTok o anuncios, que enganchan rápido y llevan a la web.
 - **Vídeo de espacio:** para alojamientos, restaurantes o tiendas físicas, recorrer el lugar ayuda a que el cliente se imagine dentro antes de venir.

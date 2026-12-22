@@ -74,7 +74,7 @@ Una buena foto no solo convence a quien llega: también ayuda a que lleguen. Las
 
 ## No solo producto
 
-Lo mismo vale para carta de restaurante, catálogo de servicios, inmuebles o el equipo de tu negocio. Imágenes propias, no banco de fotos que tiene medio mundo. Si tienes un bar o un restaurante, en el post sobre [diseño de cartas y menús](/blog/diseno-carta-menu-restaurante-cantabria/) explico cómo encajan las fotos de los platos en la carta.
+Lo mismo vale para carta de restaurante, catálogo de servicios, piezas de taller, inmuebles o el equipo de tu negocio. Imágenes propias, no banco de fotos que tiene medio mundo. Si tienes un bar o un restaurante, en el post sobre [diseño de cartas y menús](/blog/diseno-carta-menu-restaurante-cantabria/) explico cómo encajan las fotos de los platos en la carta; y si vendes a otras empresas, en [página web para empresas industriales en Cantabria](/blog/pagina-web-empresa-industrial-cantabria/) cuento qué fotos de piezas, procesos e instalaciones busca un comprador B2B.
 
 ## Empezar es sencillo
 

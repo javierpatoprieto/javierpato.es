@@ -36,7 +36,7 @@ Antes de comparar nada, comprueba que todos los presupuestos están en la misma 
 
 La línea principal de cualquier presupuesto es la web en sí. Para que sirva de algo tiene que decir, como mínimo:
 
-- **Cuántas páginas.** No es lo mismo una one-page que una web de cuatro o seis páginas. Si el presupuesto dice «web corporativa» sin más, pide el número y cuáles serían (inicio, servicios, sobre mí, contacto…).
+- **Cuántas páginas.** No es lo mismo una one-page que una web de cuatro o seis páginas. Si el presupuesto dice «web corporativa» sin más, pide el número y cuáles serían (inicio, servicios, sobre mí, contacto…); en un negocio B2B, por ejemplo, conviene definir aparte las líneas de trabajo o capacidades, como detallo en la guía de [página web para empresas industriales en Cantabria](/blog/pagina-web-empresa-industrial-cantabria/).
 - **Si es a medida o una plantilla.** Las dos opciones existen y tienen su sitio, pero no cuestan lo mismo ni se ven igual. Que te lo digan claro.
 - **Si se ve bien en el móvil y carga rápido.** Hoy debería darse por hecho, pero conviene que esté escrito.
 - **Qué SEO incluye.** «SEO» puede significar desde poner títulos a las páginas hasta trabajar el posicionamiento local de tu zona. Pregunta qué se hace en concreto.
