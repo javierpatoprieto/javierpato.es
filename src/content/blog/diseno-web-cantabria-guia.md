@@ -35,7 +35,7 @@ Si quien te atiende no te pregunta esto, mala señal.
 
 - Te enseñan "carteras" llenas de plantillas idénticas con distinto logo.
 - No te hablan de móvil ni de velocidad.
-- Te prometen el número 1 en Google "garantizado" (nadie puede garantizarlo).
+- Te prometen el número 1 en Google "garantizado" (nadie puede garantizarlo; aquí cuento [cuánto tarda realmente una web nueva en salir en Google](/blog/cuanto-tarda-web-nueva-google/)).
 - El precio es sospechosamente bajo y "luego ya veremos".
 
 ## Plantilla vs. a medida

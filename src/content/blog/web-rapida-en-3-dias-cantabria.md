@@ -67,7 +67,7 @@ Ir rápido no significa recortar en lo que se ve ni en lo que no se ve. Una one 
 
 - **Diseño a medida**, con tu marca y tu forma de hablar, no una plantilla con el logo cambiado.
 - **Móvil y velocidad.** La mayoría de la gente va a ver tu web desde el móvil, así que se diseña pensando en el móvil y se revisa que cargue rápido.
-- **SEO básico**: títulos, descripciones, estructura de encabezados e imágenes optimizadas, para que Google entienda qué haces y dónde.
+- **SEO básico**: títulos, descripciones, estructura de encabezados e imágenes optimizadas, para que Google entienda qué haces y dónde (si te preguntas por los plazos una vez publicada, aquí explico [cuánto tarda una web nueva en salir en Google](/blog/cuanto-tarda-web-nueva-google/)).
 - **Contacto integrado**, a uno o dos toques, sin formularios eternos.
 
 Y una ronda de cambios después de que la veas, para ajustar lo que haga falta antes de darla por cerrada.

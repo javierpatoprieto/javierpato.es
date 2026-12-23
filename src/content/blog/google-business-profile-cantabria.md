@@ -42,7 +42,7 @@ Google Business Profile deja publicar "novedades" (ofertas, eventos, productos).
 
 ## Ficha + web = combo ganador
 
-La ficha te da visibilidad inmediata; la web te da credibilidad y conversión. Juntas, son imbatibles en local. Si tu web es lenta o vieja, la ficha rinde menos — todo suma. Más sobre esto en [SEO local en Cantabria](/blog/seo-local-cantabria/).
+La ficha te da visibilidad inmediata mientras la web va cogiendo tracción ([cuánto tarda una web nueva en salir en Google](/blog/cuanto-tarda-web-nueva-google/)); la web te da credibilidad y conversión. Juntas, son imbatibles en local. Si tu web es lenta o vieja, la ficha rinde menos — todo suma. Más sobre esto en [SEO local en Cantabria](/blog/seo-local-cantabria/).
 
 ## Resumen en 3 pasos
 
