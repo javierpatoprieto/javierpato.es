@@ -77,7 +77,7 @@ El día que se publica la web nueva no se acaba el trabajo. Durante los días si
 - **Que no se ha quedado puesto el «no indexar».** Es el error más tonto y más caro.
 - **Que el dominio funciona con y sin «www»** y siempre acaba en la misma versión, con el candado de seguridad.
 - **Que el nuevo mapa del sitio está enviado** a Google Search Console y que las páginas importantes se solicitan para indexar.
-- **Que los formularios y el botón de llamada funcionan.** Parece obvio. No siempre lo es.
+- **Que los formularios, el botón de llamada y el [correo con tu dominio](/blog/correo-profesional-dominio/) funcionan.** Al mover DNS o servidor es fácil dejar el email sin recibir mensajes si no se revisan los registros.
 
 Es normal que las posiciones se muevan unos días mientras Google rastrea la web nueva. Lo que hay que vigilar es que, pasadas unas semanas, las páginas importantes sigan apareciendo. Si alguna se cae, casi siempre hay una redirección que falta o un texto que se recortó de más, y se arregla. Si en vez de cambiar de web estrenas una desde cero, los plazos son otros: los cuento en [cuánto tarda una web nueva en salir en Google](/blog/cuanto-tarda-web-nueva-google/).
 

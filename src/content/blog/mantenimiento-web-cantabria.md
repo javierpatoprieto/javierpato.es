@@ -44,7 +44,7 @@ Hay cosas que conviene mirar a menudo, porque si fallan te cuestan clientes desd
 
 - **Que la web carga y se ve bien** en móvil y en ordenador.
 - **Que los formularios y los botones de contacto funcionan.** Un formulario roto es lo más traicionero que hay: la web parece perfecta, pero los mensajes no llegan a ningún sitio.
-- **Que el teléfono, el WhatsApp y el correo son los buenos.**
+- **Que el teléfono, el WhatsApp y el [correo profesional con tu dominio](/blog/correo-profesional-dominio/) funcionan y son los buenos.**
 - **Que las copias de seguridad se están haciendo** y que se pueden recuperar.
 - **Las actualizaciones pendientes**, para que no se acumulen y un día haya que hacer veinte de golpe.
 

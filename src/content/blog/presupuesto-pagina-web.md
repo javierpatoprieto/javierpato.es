@@ -48,7 +48,7 @@ Si el presupuesto no baja a este nivel, no estás comparando webs: estás compar
 
 Aquí es donde más sorpresas hay. La web se paga una vez, pero para que siga en internet hacen falta cosas que se renuevan:
 
-- **Dominio**: tu dirección (.es, .com). Se renueva cada año.
+- **Dominio**: tu dirección (.es, .com). Se renueva cada año y te permite tener [correo profesional con tu dominio](/blog/correo-profesional-dominio/).
 - **Alojamiento (hosting)**: el servidor donde vive la web. También se paga cada año, o cada mes.
 - **Mantenimiento**: actualizaciones, copias de seguridad, pequeños cambios y soporte.
 
