@@ -31,3 +31,5 @@ Cercanía y profesionalidad a la vez. Ni folleto de clínica, ni cuenta de Insta
 ## Menos llamadas, más agenda
 
 Una primera impresión a la altura del trato que da Fisio Mamá. Menos llamadas, más agenda, y la tranquilidad —para ellas y para la clínica— de que la web está haciendo su trabajo.
+
+Si llevas una consulta de fisioterapia, aquí explico cómo plantear una [web para fisioterapeutas en Santander](/blog/web-fisioterapia-santander/) para facilitar las citas y transmitir confianza desde el primer vistazo.

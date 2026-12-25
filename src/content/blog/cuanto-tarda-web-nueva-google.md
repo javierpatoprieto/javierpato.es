@@ -31,7 +31,7 @@ Es una de las preguntas que más me hacen cuando entrego una web en Cantabria: *
 Cuando dices que tu web no sale en Google puedes estar hablando de dos situaciones que no se parecen:
 
 1. **Que Google todavía no la ha encontrado** (no está indexada). Si buscas el nombre exacto de tu negocio, o pegas la dirección de la web, no aparece.
-2. **Que está en Google, pero no donde tú la buscas.** La web existe en el índice, pero cuando alguien escribe «fisioterapeuta en Santander» o «diseño web Cantabria» salen otros. Eso no es un problema de indexación: es de posicionamiento.
+2. **Que está en Google, pero no donde tú la buscas.** La web existe en el índice, pero cuando alguien escribe [«fisioterapeuta en Santander»](/blog/web-fisioterapia-santander/) o «diseño web Cantabria» salen otros. Eso no es un problema de indexación: es de posicionamiento.
 
 El primer mes, casi todo el mundo está pendiente de lo segundo y se olvida de lo primero. Es al revés: primero Google tiene que encontrar la web, entenderla y decidir si la incluye. Después, con el tiempo y el trabajo, puede ir apareciendo en búsquedas más competidas. Nadie te puede garantizar el primer puesto. El propio Google lo dice con todas las letras: [no hay ningún secreto para posicionar automáticamente un sitio en el primer lugar](https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=es).
 
