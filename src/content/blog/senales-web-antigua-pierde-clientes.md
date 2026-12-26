@@ -99,6 +99,6 @@ Un rediseño no tiene por qué ser caro ni eterno: muchas veces se resuelve [des
 
 ## Rediseño web en Cantabria
 
-Trabajo con negocios de toda Cantabria. Si estás en la capital, tienes los detalles en [diseño web en Santander](/diseno-web-santander/); para el resto de la comunidad, en [diseño web en Cantabria](/diseno-web-cantabria/). Y si quieres hacerte una idea de números antes de nada, en [cuánto cuesta una página web en Cantabria](/blog/cuanto-cuesta-pagina-web-cantabria/) lo tienes desglosado.
+Trabajo con negocios de toda Cantabria. Si estás en la capital, tienes los detalles en [diseño web en Santander](/diseno-web-santander/); para el resto de la comunidad, en [diseño web en Cantabria](/diseno-web-cantabria/). Si quieres hacerte una idea de números antes de nada, en [cuánto cuesta una página web en Cantabria](/blog/cuanto-cuesta-pagina-web-cantabria/) lo tienes desglosado, y aquí tienes [qué necesitas preparar para encargar tu web](/blog/que-necesito-para-hacer-mi-pagina-web/).
 
 ¿Tu web da más vergüenza que clientes? Mira qué incluye un [rediseño de web en Cantabria](/diseno-web-cantabria/) y, si quieres que le eche un vistazo antes, [cuéntame tu caso](/contacto/).

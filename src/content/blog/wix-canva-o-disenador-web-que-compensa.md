@@ -43,4 +43,4 @@ Una [web one page](/precios/) hecha por mí en tres días, con tu dominio y sin 
 
 No es "¿cuánto cuesta la web?", sino "¿cuánto me cuesta cada cliente que no llega?". Si un solo cliente al mes te paga la web, la decisión está tomada. Si no, quizá con Wix te vale. Te lo digo sin compromiso.
 
-¿Dudas entre hacerla tú o encargarla? Compara con lo que incluye mi [diseño web en Cantabria](/diseno-web-cantabria/) y saca cuentas. Si sigues sin verlo claro, cuéntame tu caso y te digo con sinceridad qué te compensa: [escríbeme](/contacto/).
+¿Dudas entre hacerla tú o encargarla? Compara con lo que incluye mi [diseño web en Cantabria](/diseno-web-cantabria/), revisa [qué necesitas para encargar tu página web](/blog/que-necesito-para-hacer-mi-pagina-web/) y saca cuentas. Si sigues sin verlo claro, cuéntame tu caso y te digo con sinceridad qué te compensa: [escríbeme](/contacto/).

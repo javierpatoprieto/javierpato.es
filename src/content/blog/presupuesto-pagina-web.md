@@ -70,7 +70,7 @@ En mis planes entra una ronda de cambios, y lo pongo por escrito antes de empeza
 
 ## Plazos: cuándo empieza a contar el reloj
 
-Un plazo de entrega solo tiene sentido si se sabe desde cuándo cuenta. Normalmente el reloj arranca cuando el diseñador tiene todo lo necesario: textos, fotos, logo, accesos. Si tú tardas tres semanas en mandar las fotos, la web no puede estar en una.
+Un plazo de entrega solo tiene sentido si se sabe desde cuándo cuenta. Normalmente el reloj arranca cuando el diseñador tiene [todo lo necesario para encargar tu página web](/blog/que-necesito-para-hacer-mi-pagina-web/): textos, fotos, logo, accesos. Si tú tardas tres semanas en mandar las fotos, la web no puede estar en una.
 
 Pregunta qué tienes que entregar tú y cuándo, y cuál es el plazo desde ese momento. Como referencia, en mis planes la one-page se entrega en 3 días, la Básica y la Pro en una semana y la tienda online en 2 o 3 semanas.
 
