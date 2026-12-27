@@ -99,6 +99,6 @@ Para la mayoría de despachos, una [web bien resuelta desde 299€](/precios/) q
 3. **Contacto discreto** y formularios que piden solo lo necesario.
 4. **Ficha de Google** completa y enlazada a la web.
 
-Y mantenerla al día: un área que ya no llevas o un teléfono antiguo dan mala imagen ([mantenimiento web](/blog/mantenimiento-web-cantabria/)). Si trabajas por tu cuenta, también te puede servir cómo planteo las [webs para autónomos en Cantabria](/diseno-web-autonomos-cantabria/).
+Y mantenerla al día: un área que ya no llevas o un teléfono antiguo dan mala imagen ([mantenimiento web](/blog/mantenimiento-web-cantabria/)). Si trabajas por tu cuenta, también te puede servir cómo planteo las [webs para autónomos en Cantabria](/diseno-web-autonomos-cantabria/). Y si además llevas temas fiscales o laborales, mira lo que cuento sobre la [web para asesorías y gestorías](/blog/web-asesoria-gestoria-cantabria/).
 
 ¿Tienes un despacho en Cantabria y tu web no está a la altura de tu trabajo? Así planteo el [diseño web en Cantabria](/diseno-web-cantabria/) para negocios de servicios como el tuyo, y si prefieres contármelo antes, [escríbeme](/contacto/).
