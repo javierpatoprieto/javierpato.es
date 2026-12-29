@@ -22,7 +22,7 @@ El autónomo o la pyme que compara webs se hace cuatro preguntas en segundos:
 3. **¿Puedo contactar sin drama?** Teléfono, WhatsApp o un formulario corto, y qué pasa después.
 4. **¿Me atiendes en mi zona?** Santander, Torrelavega o el resto de Cantabria, dicho con naturalidad.
 
-Si fallas en la confianza o en el botón de contacto, pierdes el encargo aunque Google te traiga la visita.
+Si fallas en la confianza o en el botón de contacto, pierdes el encargo aunque Google te traiga la visita. Con los abogados pasa lo mismo, y lo cuento en la [web para despachos de abogados en Cantabria](/blog/web-abogado-despacho-cantabria/).
 
 ## El problema de la mayoría de webs de asesorías
 

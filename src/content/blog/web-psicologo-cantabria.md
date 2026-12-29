@@ -61,7 +61,7 @@ Lo que alguien cuenta sobre su estado emocional son datos de salud, y el RGPD lo
 - **Casilla de consentimiento** y enlace a la política de privacidad junto al botón de enviar.
 - **Cookies bien gestionadas** y **aviso legal** con tus datos profesionales y tu colegiación.
 
-Lo legal conviene revisarlo con tu colegio o con quien te lleve la protección de datos; la web tiene que estar preparada para aplicarlo.
+Lo legal conviene revisarlo con tu colegio o con quien te lleve la protección de datos; la web tiene que estar preparada para aplicarlo. Ocurre en cualquier profesión colegiada: en la [web para abogados en Cantabria](/blog/web-abogado-despacho-cantabria/) explico cómo mostrar la colegiación y respetar la deontología.
 
 ## Quita fricción a la primera toma de contacto
 
