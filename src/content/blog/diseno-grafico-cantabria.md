@@ -24,7 +24,7 @@ Dependiendo de tu negocio, esto es lo que suele tener más impacto:
 
 - **Hostelería:** carta, cartelería, packaging de take-away, redes.
 - **Comercio:** escaparate, bolsas, etiquetas, fichas de producto.
-- **Servicios (clínicas, [asesorías](/blog/web-asesoria-gestoria-cantabria/), [despachos de abogados](/blog/web-abogado-despacho-cantabria/)):** identidad, papelería, presentaciones, plantillas para redes.
+- **Servicios (clínicas, [asesorías](/blog/web-asesoria-gestoria-cantabria/), [despachos de abogados](/blog/web-abogado-despacho-cantabria/), [estudios de arquitectura](/blog/web-arquitecto-estudio-cantabria/)):** identidad, papelería, presentaciones, plantillas para redes.
 - **Empresas que venden a otras empresas:** el [dossier comercial](/diseno-grafico-cantabria/#dossier), que es la pieza que decide un contrato.
 - **Producto local:** etiquetas, catálogo y las fotos que luego necesitará tu [tienda online](/tienda-online-cantabria/).
 

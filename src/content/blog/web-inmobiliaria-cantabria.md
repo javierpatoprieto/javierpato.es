@@ -52,7 +52,7 @@ Un buscador con veinte filtros queda muy profesional, pero con una cartera peque
 
 ## Las fotos lo son casi todo
 
-Un piso con fotos oscuras y torcidas se vende peor y más barato. Aquí entra la [fotografía de producto](/blog/fotografia-producto-cantabria/) —en este caso, de inmueble— y una web que las presente con el espacio que merecen. La diferencia entre "otro anuncio" y "quiero ver esta casa" muchas veces es la primera imagen.
+Un piso con fotos oscuras y torcidas se vende peor y más barato. Aquí entra la [fotografía de producto](/blog/fotografia-producto-cantabria/) —en este caso, de inmueble— y una web que las presente con el espacio que merecen. Los arquitectos se juegan lo mismo con su portfolio, como explico en la [web para arquitectos e interioristas en Cantabria](/blog/web-arquitecto-estudio-cantabria/). La diferencia entre "otro anuncio" y "quiero ver esta casa" muchas veces es la primera imagen.
 
 Luz natural, líneas rectas, estancias recogidas y una foto de cada espacio importante. Si hay vistas, terraza o jardín, esa es tu portada.
 

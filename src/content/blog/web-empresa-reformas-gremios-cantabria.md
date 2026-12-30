@@ -20,7 +20,7 @@ No busca "empresa líder en soluciones integrales". Busca "reforma baño Torrela
 
 ### Fotos de trabajos reales, antes y después
 
-Es lo que más vende en este sector. Un antes y después de un baño, hecho con el móvil, convence más que cualquier texto. Si tienes veinte, elegimos los seis mejores. Si las fotos son flojas, las mejoro o [genero imágenes con IA](/proyectos/servicio/imagen-y-video-con-ia/) para el resto de la web, pero los trabajos son siempre los tuyos.
+Es lo que más vende en este sector. Un antes y después de un baño, hecho con el móvil, convence más que cualquier texto. A un estudio de arquitectura le pasa igual a otra escala, y lo cuento en la [web para arquitectos en Cantabria](/blog/web-arquitecto-estudio-cantabria/). Si tienes veinte, elegimos los seis mejores. Si las fotos son flojas, las mejoro o [genero imágenes con IA](/proyectos/servicio/imagen-y-video-con-ia/) para el resto de la web, pero los trabajos son siempre los tuyos.
 
 ### Zona clara
 
