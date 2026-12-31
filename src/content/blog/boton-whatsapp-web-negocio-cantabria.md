@@ -14,7 +14,7 @@ Mira tu móvil. ¿Cuántos correos has mandado hoy? ¿Y cuántos WhatsApps? Pues
 
 ## Por qué WhatsApp gana al formulario
 
-Un formulario pide esfuerzo: campos, nombre, email, aceptar la política... y luego esperar. WhatsApp es lo que la gente ya usa a diario: escribe una frase y sigue con su vida. Baja la barrera y, sobre todo, abre una conversación que puedes llevar hasta el cierre. Para un fontanero, una peluquería o una casa rural, esa conversación es la venta.
+Un formulario pide esfuerzo: campos, nombre, email, aceptar la política... y luego esperar. WhatsApp es lo que la gente ya usa a diario: escribe una frase y sigue con su vida. Baja la barrera y, sobre todo, abre una conversación que puedes llevar hasta el cierre. Para un fontanero, una peluquería, una casa rural o una [inmobiliaria](/blog/web-inmobiliaria-cantabria/), esa conversación es la venta.
 
 ## Cómo ponerlo bien
 

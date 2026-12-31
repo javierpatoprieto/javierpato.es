@@ -47,7 +47,7 @@ Contado así, el proyecto deja de ser «una casa bonita» y demuestra cómo pien
 
 Una web bien planteada no solo enseña: filtra. Comunica tu estilo y tu nivel de forma que el cliente que llega ya viene alineado contigo, y no pierdes tiempo con encargos que no encajan. Ahí es donde el mensaje y la [identidad de marca](/blog/branding-cantabria/) importan tanto como las fotos.
 
-Ayuda mucho decir con claridad **qué tipo de encargos haces**: vivienda unifamiliar, rehabilitación, reforma interior, locales, interiorismo, obra pública… Y también, si quieres, cómo trabajas: si acompañas al cliente desde el anteproyecto hasta la dirección de obra o si te centras en una parte. Quien busca una rehabilitación en un pueblo no quiere adivinar si eso es lo tuyo.
+Ayuda mucho decir con claridad **qué tipo de encargos haces**: vivienda unifamiliar, rehabilitación, reforma interior, locales, interiorismo, obra pública… Y también, si quieres, cómo trabajas: si acompañas al cliente desde el anteproyecto hasta la dirección de obra o si te centras en una parte. Quien busca una rehabilitación en un pueblo no quiere adivinar si eso es lo tuyo. Las [webs de inmobiliarias](/blog/web-inmobiliaria-cantabria/) tienen el mismo reto con cada vivienda: la foto y el texto venden antes que la visita.
 
 ## Qué debe tener la web de un estudio
 

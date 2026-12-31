@@ -70,7 +70,7 @@ Algunas pautas que sigo al escribirla:
 
 ## Formulario, llamada o WhatsApp
 
-La acción final tiene que ser la más cómoda para tu cliente, no para ti. En muchos negocios locales la gente prefiere escribir por WhatsApp antes que rellenar un formulario; en otros, una llamada es lo natural; y para pedir presupuestos detallados un formulario corto ayuda a recibir la información ordenada. Lo importante es elegir una vía principal y no llenar la página de opciones. Si te decides por WhatsApp, te explico cómo hacerlo bien en [botón de WhatsApp en tu web](/blog/boton-whatsapp-web-negocio-cantabria/).
+La acción final tiene que ser la más cómoda para tu cliente, no para ti. En muchos negocios locales la gente prefiere escribir por WhatsApp antes que rellenar un formulario; en otros, una llamada es lo natural; y para pedir presupuestos detallados un formulario corto ayuda a recibir la información ordenada (es lo que hace, por ejemplo, la página con la que una [inmobiliaria capta propietarios](/blog/web-inmobiliaria-cantabria/) que quieren vender). Lo importante es elegir una vía principal y no llenar la página de opciones. Si te decides por WhatsApp, te explico cómo hacerlo bien en [botón de WhatsApp en tu web](/blog/boton-whatsapp-web-negocio-cantabria/).
 
 Y pide solo los datos imprescindibles. Cada campo de más en un formulario es una excusa para dejarlo a medias.
 
