@@ -30,7 +30,7 @@ Quien busca así no está curioseando: quiere saber si lo tienes, si estás abie
 
 ## Búsquedas locales: habla como habla tu cliente
 
-Tu cliente no busca «soluciones integrales de equipamiento». Busca *"zapatería en Torrelavega"*, *"regalos en el centro de Torrelavega"* o *"tienda de deporte cerca de mí"*. Escribe tu web con esas palabras: qué vendes, en qué ciudad, en qué zona y para quién.
+Tu cliente no busca «soluciones integrales de equipamiento». Busca *"zapatería en Torrelavega"*, *"regalos en el centro de Torrelavega"* o *"tienda de deporte cerca de mí"*. Escribe tu web con esas palabras: qué vendes, en qué ciudad, en qué zona y para quién. En los servicios pasa igual: quien necesita un taller busca *"pre-ITV Torrelavega"*, como cuento en la [web para talleres mecánicos en Cantabria](/blog/web-taller-mecanico-cantabria/).
 
 - **Nombra la ciudad y la zona** donde estás, sin rellenar el texto de repeticiones.
 - **Explica tus categorías** con el nombre que usa la gente, no el del proveedor.

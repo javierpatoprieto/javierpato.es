@@ -31,7 +31,7 @@ No siempre. A veces lo que necesitas es captar clientes locales y una buena [web
 - Quieres vender fuera de tu zona.
 - Tienes catálogo y volumen suficiente para justificarlo.
 
-Un taller o un [despacho](/blog/web-asesoria-gestoria-cantabria/) no necesita carrito: necesita que le llamen. Pero si haces conservas, quesos, cerámica o ropa, o tienes una tienda en Santander o Torrelavega donde ya te piden "¿me lo mandas?", la tienda online tiene mucho sentido.
+Un [taller mecánico](/blog/web-taller-mecanico-cantabria/) o un [despacho](/blog/web-asesoria-gestoria-cantabria/) no necesita carrito: necesita que le llamen. Pero si haces conservas, quesos, cerámica o ropa, o tienes una tienda en Santander o Torrelavega donde ya te piden "¿me lo mandas?", la tienda online tiene mucho sentido.
 
 ## Qué necesita una tienda para vender
 
