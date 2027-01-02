@@ -49,7 +49,7 @@ El mayor salto para una clínica es **quitar fricción a la cita**. Mucha gente 
 Las opciones, de más sencilla a más completa:
 
 1. **Botón de WhatsApp o llamada** bien visible en el móvil.
-2. **Formulario corto**: nombre, contacto, tratamiento y preferencia horaria. Nada de «cuéntame qué te pasa», porque eso son datos de salud.
+2. **Formulario corto**: nombre, contacto, tratamiento y preferencia horaria. Nada de «cuéntame qué te pasa», porque eso son datos de salud. En psicología la privacidad pesa todavía más, y lo cuento en la [web para psicólogos en Cantabria](/blog/web-psicologo-cantabria/).
 3. **Reserva online conectada a tu agenda**, normalmente con el programa de gestión que ya usas.
 
 Si tu herramienta lo permite, activa los **recordatorios automáticos** por correo, SMS o WhatsApp. Ayudan a reducir las citas a las que nadie se presenta y le ahorran llamadas a recepción. Eso sí: que el recordatorio diga la hora y el sitio, no el motivo de la consulta.

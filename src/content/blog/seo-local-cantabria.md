@@ -32,7 +32,7 @@ Aquí entra el diseño: una web que **carga rápido**, se ve bien en el móvil y
 
 ### 4. Páginas pensadas por servicio y zona
 
-En vez de una sola página genérica, ayuda tener páginas específicas: una para cada servicio importante, mencionando la zona. Es justo lo que hago en la página de [diseño web en Cantabria](/diseno-web-cantabria/) o, en salud, al estructurar por tratamientos una [web para fisioterapeutas en Santander](/blog/web-fisioterapia-santander/).
+En vez de una sola página genérica, ayuda tener páginas específicas: una para cada servicio importante, mencionando la zona. Es justo lo que hago en la página de [diseño web en Cantabria](/diseno-web-cantabria/) o, en salud, al estructurar por tratamientos una [web para fisioterapeutas en Santander](/blog/web-fisioterapia-santander/) o, con un tono más cuidado, una [web para psicólogos en Cantabria](/blog/web-psicologo-cantabria/).
 
 ### 5. Contenido útil (un blog)
 

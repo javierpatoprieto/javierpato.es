@@ -58,7 +58,7 @@ Si te buscas y no apareces, tienes un problema de [SEO local](/blog/seo-local-ca
 
 Lo habitual en una web antigua es que todo esté en una sola página o, al revés, repartido en páginas casi iguales que compiten entre ellas. Faltan títulos que digan qué haces y dónde, la dirección y el teléfono no coinciden con los de tu [ficha de Google Business](/blog/google-business-profile-cantabria/), y nadie le explica a Google qué es cada cosa. Un rediseño es el momento perfecto para ordenar todo eso desde la base, en lugar de poner parches encima de algo que ya falla.
 
-**Cómo comprobarlo:** busca en Google lo que haces y tu zona, por ejemplo "fisioterapeuta en Torrelavega" o "reformas en Santander", sin poner el nombre de tu negocio. Si no te encuentras, tus clientes tampoco.
+**Cómo comprobarlo:** busca en Google lo que haces y tu zona, por ejemplo "fisioterapeuta en Torrelavega", "reformas en Santander" o "[psicólogo en Santander](/blog/web-psicologo-cantabria/)", sin poner el nombre de tu negocio. Si no te encuentras, tus clientes tampoco.
 
 ## 5. Te da reparo enseñarla
 
